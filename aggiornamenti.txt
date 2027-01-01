@@ -1,0 +1,4 @@
+titolo=Papà, titolo forte e corto: prima la parola che colpisce, poi la promessa.
+copertina=Papà, copertina pulita: viso grande, tre parole al massimo, contrasto forte.
+scena=Papà, scena naturale: pensa con la mano sul mento, poi emozione, poi parla.
+idea=Papà, apri con una frase che colpisce nei primi tre secondi, poi chiudi con una domanda.
